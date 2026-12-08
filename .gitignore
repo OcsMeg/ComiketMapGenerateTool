@@ -1,0 +1,62 @@
+# Unity が自動生成するフォルダ
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset Store のツール類
+/[Aa]ssets/AssetStoreTools*
+
+# Visual Studio / Rider のキャッシュ
+.vs/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# デバッグシンボル・クラッシュログ
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-buildid.txt
+
+# ビルド成果物
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+
+# Gradle / Android
+/[Aa]ssets/[Pp]lugins/[Aa]ndroid/gradleOut*
+/[Aa]ssets/[Pp]lugins/[Aa]ndroid/gradleOut*.meta
+
+# Addressables のビルドキャッシュ
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# OS が作るファイル
+.DS_Store
+Thumbs.db
+Desktop.ini
