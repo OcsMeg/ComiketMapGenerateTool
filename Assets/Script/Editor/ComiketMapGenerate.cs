@@ -15,26 +15,29 @@ public class ComiketMapGenerate : EditorWindow
         window.titleContent = new GUIContent("ComiketMapGenerate");
         window.Show();
     }
-    // UI設定
+    
+    [Header("UI設定")]
     [SerializeField] private VisualTreeAsset _rootVisualTreeAsset;
     [SerializeField] private StyleSheet _rootStyleSheet;
+    
+    [Header("ホールSceneを生成するパス")]
+    [SerializeField] private ComiketMapSettings _mapSettings;
     private void CreateGUI()
     {
         _rootVisualTreeAsset.CloneTree(rootVisualElement);
         rootVisualElement.styleSheets.Add(_rootStyleSheet);
         
         // マップ生成
-        string sceneFolderPath = "Assets/Scenes";
         var mapGenButton = rootVisualElement.Q<Button>("createButton");
         mapGenButton.clicked += () =>
         {
             // 開催回読み取り
             int comiketEdition = rootVisualElement.Q<IntegerField>("comiketEdition").value;
             // Assets/Scenes/C(開催回)とフォルダを作成
-            string generateFolderPath = $"{sceneFolderPath}/C{comiketEdition}";
+            string generateFolderPath = $"{_mapSettings.SceneFolderPath}/C{comiketEdition}";
             if (!AssetDatabase.IsValidFolder(generateFolderPath))
             {
-                AssetDatabase.CreateFolder(sceneFolderPath, $"C{comiketEdition}");
+                AssetDatabase.CreateFolder(_mapSettings.SceneFolderPath, $"C{comiketEdition}");
             }
             
             // C(開催回)フォルダの中にホールSceneを作成する

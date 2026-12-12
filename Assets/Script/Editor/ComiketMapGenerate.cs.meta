@@ -7,6 +7,7 @@ MonoImporter:
   - m_ViewDataDictionary: {instanceID: 0}
   - _rootVisualTreeAsset: {fileID: 9197481963319205126, guid: 47776cef326f548efb8a662861a6a46a, type: 3}
   - _rootStyleSheet: {fileID: 7433441132597879392, guid: 8db6bc8c14790411f85204c94fda7c98, type: 3}
+  - _mapSettings: {fileID: 11400000, guid: ed71ed4873de44810b731a95fd130d6b, type: 2}
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 
